@@ -1,0 +1,272 @@
+PS C:\Users\LOQ 15IAX9E\Documents\Tugas Kuliah\Semester 5\Machine Vision\Midterm> & "C:/Users/LOQ 15IAX9E/Documents/Tugas Kuliah/Semester 5/Machine Vision/Midterm/venv/Scripts/Activate.ps1"
+(venv) PS C:\Users\LOQ 15IAX9E\Documents\Tugas Kuliah\Semester 5\Machine Vision\Midterm> & "C:/Users/LOQ 15IAX9E/Documents/Tugas Kuliah/Semester 5/Machine Vision/Midterm/venv/Scripts/python.exe" "c:/Users/LOQ 15IAX9E/Documents/Tugas Kuliah/Semester 5/Machine Vision/Midterm/main.py"
+--- Step 1 : Loading Dataset ---
+Reading CSV file from : C:\Users\LOQ 15IAX9E\Documents\Tugas Kuliah\Semester 5\Machine Vision\Midterm\archive\emnist-letters-train.csv
+CSV file loaded successfully.
+Total data loaded : 88800 samples
+Fixing image orientation (rotate & flip)...
+Image orientation fixed.
+
+--- Step 2 : Performing Data Sampling ---
+Taking 500 samples per class for 26 classes...
+Sampling complete. Total data for this experiment : 13000 samples.
+
+--- Step 3 : HOG Feature Extraction ---
+Processing images for HOG feature extraction...
+HOG extraction finished in 1.59 seconds.
+HOG feature dataset shape : (13000, 144)
+
+--- Step 4 : Model Evaluation with LOOCV ---
+SVM model prepared with kernel ='linear' and C =1.0
+Validation method: Leave-One-Out (will run 13000 iterations).
+
+===============================================================
+STARTING LOOCV EVALUATION.....)
+The process will take a long time, do not close the application!!!.....
+===============================================================
+
+LOOCV evaluation finished in 88.42 minutes.
+
+--- Step 5 : Displaying Performance Results ---
+Accuracy: 82.5538%
+
+Classification Report (Precision, Recall, F1-Score):
+              precision    recall  f1-score   support
+
+           A     0.7132    0.7760    0.7433       500
+           B     0.7996    0.8140    0.8067       500
+           C     0.8583    0.8600    0.8591       500
+           D     0.8330    0.8180    0.8254       500
+           E     0.8103    0.8460    0.8278       500
+           F     0.8443    0.7920    0.8173       500
+           G     0.6695    0.6400    0.6544       500
+           H     0.7651    0.8340    0.7981       500
+           I     0.6768    0.6660    0.6714       500
+           J     0.8598    0.8220    0.8405       500
+           K     0.9179    0.8940    0.9058       500
+           L     0.7180    0.7640    0.7403       500
+           M     0.8854    0.8960    0.8907       500
+           N     0.7475    0.7340    0.7407       500
+           O     0.8722    0.9280    0.8992       500
+           P     0.8909    0.8980    0.8944       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           T     0.8317    0.8300    0.8308       500
+           U     0.8283    0.8780    0.8524       500
+           V     0.8502    0.8740    0.8619       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           T     0.8317    0.8300    0.8308       500
+           U     0.8283    0.8780    0.8524       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           T     0.8317    0.8300    0.8308       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           Q     0.6985    0.6720    0.6850       500
+           Q     0.6985    0.6720    0.6850       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           T     0.8317    0.8300    0.8308       500
+           U     0.8283    0.8780    0.8524       500
+           V     0.8502    0.8740    0.8619       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           Q     0.6985    0.6720    0.6850       500
+           Q     0.6985    0.6720    0.6850       500
+           R     0.8040    0.7960    0.8000       500
+           S     0.9263    0.9300    0.9281       500
+           T     0.8317    0.8300    0.8308       500
+           U     0.8283    0.8780    0.8524       500
+           V     0.8502    0.8740    0.8619       500
+           W     0.9064    0.8520    0.8784       500
+           X     0.9398    0.9060    0.9226       500
+           Y     0.8874    0.8200    0.8524       500
+           Z     0.9545    0.9240    0.9390       500
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+           T     0.8317    0.8300    0.8308       500
+           U     0.8283    0.8780    0.8524       500
+           V     0.8502    0.8740    0.8619       500
+           W     0.9064    0.8520    0.8784       500
+           X     0.9398    0.9060    0.9226       500
+           Y     0.8874    0.8200    0.8524       500
+           Z     0.9545    0.9240    0.9390       500
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+           W     0.9064    0.8520    0.8784       500
+           X     0.9398    0.9060    0.9226       500
+           Y     0.8874    0.8200    0.8524       500
+           Z     0.9545    0.9240    0.9390       500
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+           X     0.9398    0.9060    0.9226       500
+           Y     0.8874    0.8200    0.8524       500
+           Z     0.9545    0.9240    0.9390       500
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+           Y     0.8874    0.8200    0.8524       500
+           Z     0.9545    0.9240    0.9390       500
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+    accuracy                         0.8255     13000
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+   macro avg     0.8265    0.8255    0.8256     13000
+weighted avg     0.8265    0.8255    0.8256     13000
+
+
+Generating Confusion Matrix plot...
+Generating Confusion Matrix plot...
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Generating Confusion Matrix plot...
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+
+
+
+
+
+
+
+Generating Confusion Matrix plot...
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+
+
+
+
+
+
+
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+
+
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+Confusion Matrix plot saved as 'confusion_matrix_loocv.png'
+
+=================================================
+Name     : Gusti Hakim Thoriq Wicaksono
+NIM      : 4212301085
+Class    : Mechatronics 5C - Morning
+All steps have been completed successfully.
+=================================================
+(venv) PS C:\Users\LOQ 15IAX9E\Documents\Tugas Kuliah\Semester 5\Machine Vision\Midterm>
